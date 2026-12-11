@@ -5,13 +5,13 @@
 class Asc < Formula
   desc "AWS Simple CLI (ASC) - A simplified interface for AWS operations."
   homepage "https://github.com/harleymckenzie/asc"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/harleymckenzie/asc/releases/download/v0.10.0/asc_Darwin_x86_64.tar.gz"
-    sha256 "b6a1643a4b4555ac2c9201d8ddb5665b1fc1f47f6511ede871f7f6233b3d02c1"
+    url "https://github.com/harleymckenzie/asc/releases/download/v0.11.0/asc_Darwin_x86_64.tar.gz"
+    sha256 "66ae897c1233a748d920687142e6df9e02a13594f9f258b66bda06d511251a78"
 
     define_method(:install) do
       bin.install "asc"
@@ -19,8 +19,8 @@ class Asc < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/harleymckenzie/asc/releases/download/v0.10.0/asc_Darwin_arm64.tar.gz"
-    sha256 "2b5c2acb446d83670dfb68e8b54adfd3bd6639b968b03131abe068ddb32a9b3f"
+    url "https://github.com/harleymckenzie/asc/releases/download/v0.11.0/asc_Darwin_arm64.tar.gz"
+    sha256 "2735c3cdaf0df028cb287169aa48e81f1f8e612bf914774cd2c2f2464b2ca89e"
 
     define_method(:install) do
       bin.install "asc"
